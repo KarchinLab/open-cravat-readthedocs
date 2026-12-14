@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="989" height="360" viewBox="0 0 989 360" style="color-scheme: light dark">
+<defs>
+</defs>
+<metadata id="diagram-manifest" data-schema-version="1.0"><![CDATA[{"groups":[{"color":"#4CAF50","id":"main","label":"Annotation"},{"color":"#2196F3","id":"vcfanno","label":"Fast VCF mode (--vcfanno)"},{"color":"#F5A623","id":"reports","label":"Reports"}],"height":360,"match":{"flags":"i","target":"fqProcessName","type":"regex"},"nodes":[{"groups":["main","vcfanno"],"h":14.0,"id":"input","label":"Input variants","patterns":[],"r":5.0,"rx":5.0,"w":10.0,"x":97.0,"y":122.0},{"groups":["main","vcfanno"],"h":14.0,"id":"modules","label":"OPENCRAVAT_SETUP","patterns":[],"r":5.0,"rx":5.0,"w":10.0,"x":222.5,"y":122.0},{"groups":["main"],"h":10.0,"id":"run","label":"OC_BATCH","patterns":[],"r":5.0,"rx":5.0,"w":10.0,"x":423.3,"y":120.0},{"groups":["main","reports"],"h":14.0,"id":"merge","label":"OPENCRAVAT_MERGEREPORT","patterns":[],"r":5.0,"rx":5.0,"w":10.0,"x":548.8,"y":122.0},{"groups":["main"],"h":10.0,"id":"sqlite","label":"SQLite results","patterns":[],"r":5.0,"rx":5.0,"w":10.0,"x":749.6,"y":120.0},{"groups":["reports"],"h":10.0,"id":"reports","label":"VCF / TSV / Excel / SigProfiler reports","patterns":[],"r":5.0,"rx":5.0,"w":10.0,"x":749.6,"y":168.0},{"groups":["vcfanno"],"h":10.0,"id":"vcfanno","label":"OPENCRAVAT_VCFANNO","patterns":[],"r":5.0,"rx":5.0,"w":10.0,"x":423.3,"y":164.0},{"groups":["vcfanno"],"h":10.0,"id":"vcf","label":"Annotated VCF","patterns":[],"r":5.0,"rx":5.0,"w":10.0,"x":548.8,"y":164.0}],"regions":[],"title":"KarchinLab/opencravat-nf","version":"1.0","width":989}]]></metadata>
+<style>.nf-metro-bg { fill: var(--nfm-map-bg, light-dark(#f5f5f5, #2b2b2b)); }
+.nf-metro-title { fill: var(--nfm-map-title-color, light-dark(#111111, #ffffff)); }
+.nf-metro-station-label { fill: var(--nfm-map-label-color, light-dark(#333333, #e0e0e0)); }
+.nf-metro-section-box { fill: var(--nfm-map-section-fill, light-dark(#ededed, #373737)); stroke: var(--nfm-map-section-stroke, light-dark(#e6e6e6, #595959)); }
+.nf-metro-section-label { fill: var(--nfm-map-section-label-color, light-dark(#666666, #c8c8c8)); }
+.nf-metro-group-label { fill: var(--nfm-map-section-label-color, light-dark(#666666, #c8c8c8)); }
+.nf-metro-group-underline { stroke: var(--nfm-map-section-label-color, light-dark(#666666, #c8c8c8)); }
+.nf-metro-legend-bg { fill: var(--nfm-map-legend-bg, light-dark(rgba(255, 255, 255, 0.8), rgba(0, 0, 0, 0.3))); }
+.nf-metro-legend-text { fill: var(--nfm-map-legend-text-color, light-dark(#333333, #e0e0e0)); }
+.nf-metro-marker-stroke { stroke: var(--nfm-map-marker-stroke, light-dark(#333333, #f0f0f0)); }
+.nf-metro-label-halo { fill: var(--nfm-map-bg, light-dark(#f5f5f5, #2b2b2b)); stroke: var(--nfm-map-bg, light-dark(#f5f5f5, #2b2b2b)); }</style>
+<rect x="0" y="0" width="989" height="360" fill="#2b2b2b" class="nf-metro-bg" />
+<text x="30.0" y="30.0" font-size="24.0" fill="#ffffff" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" class="nf-metro-title">KarchinLab/opencravat-nf</text>
+<path d="M548.8,124.0 L637.8,124.0 C644.0566437481962,124.0,649.9087704243931,127.09286328910987,653.4333682464151,132.26227342807547 L672.1666317535849,159.73772657192453 C675.6912295756068,164.90713671089014,681.5433562518037,168.0,687.8,168.0 L749.6,168.0" stroke="#F5A623" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-linejoin="round" class="metro-line-reports" data-line-id="reports" stroke-dasharray="8,4" />
+<path d="M97.0,124.0 L222.5,124.0" stroke="#2196F3" stroke-width="3.0" stroke-linecap="round" class="metro-line-vcfanno" data-line-id="vcfanno" />
+<path d="M222.5,124.0 L284.5,124.0 C290.79514606666106,124.0,296.72291236000336,126.96388314667115,300.5,132.0 L318.5,156.0 C322.27708763999664,161.03611685332885,328.20485393333894,164.0,334.5,164.0 L423.3,164.0" stroke="#2196F3" stroke-width="3.0" fill="none" stroke-linecap="round" stroke-linejoin="round" class="metro-line-vcfanno" data-line-id="vcfanno" />
+<path d="M423.3,164.0 L548.8,164.0" stroke="#2196F3" stroke-width="3.0" stroke-linecap="round" class="metro-line-vcfanno" data-line-id="vcfanno" />
+<path d="M97.0,120.0 L222.5,120.0" stroke="#4CAF50" stroke-width="3.0" stroke-linecap="round" class="metro-line-main" data-line-id="main" />
+<path d="M222.5,120.0 L423.3,120.0" stroke="#4CAF50" stroke-width="3.0" stroke-linecap="round" class="metro-line-main" data-line-id="main" />
+<path d="M423.3,120.0 L548.8,120.0" stroke="#4CAF50" stroke-width="3.0" stroke-linecap="round" class="metro-line-main" data-line-id="main" />
+<path d="M548.8,120.0 L749.6,120.0" stroke="#4CAF50" stroke-width="3.0" stroke-linecap="round" class="metro-line-main" data-line-id="main" />
+<g class="nf-metro-station-group" data-node-id="input" data-node-cx="97.0" data-node-cy="122.0" data-node-r="5.0" data-node-groups="main,vcfanno" data-node-w="10.0" data-node-h="14.0" data-node-rx="5.0">
+<rect x="92.0" y="115.0" width="10.0" height="14.0" rx="5.0" ry="5.0" fill="#ffffff" stroke="#333333" stroke-width="1.5" class="nf-metro-station" data-station-id="input" data-station-lines="main,vcfanno" data-station-label="Input variants" data-section-id="__implicit__" data-section-name="" />
+</g>
+<g class="nf-metro-station-group" data-node-id="modules" data-node-cx="222.5" data-node-cy="122.0" data-node-r="5.0" data-node-groups="main,vcfanno" data-node-w="10.0" data-node-h="14.0" data-node-rx="5.0">
+<rect x="217.5" y="115.0" width="10.0" height="14.0" rx="5.0" ry="5.0" fill="#ffffff" stroke="#333333" stroke-width="1.5" class="nf-metro-station" data-station-id="modules" data-station-lines="main,vcfanno" data-station-label="OPENCRAVAT_SETUP" data-section-id="__implicit__" data-section-name="" />
+</g>
+<g class="nf-metro-station-group" data-node-id="run" data-node-cx="423.3" data-node-cy="120.0" data-node-r="5.0" data-node-groups="main" data-node-w="10.0" data-node-h="10.0" data-node-rx="5.0">
+<rect x="418.3" y="115.0" width="10.0" height="10.0" rx="5.0" ry="5.0" fill="#ffffff" stroke="#333333" stroke-width="1.5" class="nf-metro-station" data-station-id="run" data-station-lines="main" data-station-label="OC_BATCH" data-section-id="__implicit__" data-section-name="" />
+</g>
+<g class="nf-metro-station-group" data-node-id="merge" data-node-cx="548.8" data-node-cy="122.0" data-node-r="5.0" data-node-groups="main,reports" data-node-w="10.0" data-node-h="14.0" data-node-rx="5.0">
+<rect x="543.8" y="115.0" width="10.0" height="14.0" rx="5.0" ry="5.0" fill="#ffffff" stroke="#333333" stroke-width="1.5" class="nf-metro-station" data-station-id="merge" data-station-lines="main,reports" data-station-label="OPENCRAVAT_MERGEREPORT" data-section-id="__implicit__" data-section-name="" />
+</g>
+<g class="nf-metro-station-group" data-node-id="sqlite" data-node-cx="749.6" data-node-cy="120.0" data-node-r="5.0" data-node-groups="main" data-node-w="10.0" data-node-h="10.0" data-node-rx="5.0">
+<rect x="744.6" y="115.0" width="10.0" height="10.0" rx="5.0" ry="5.0" fill="#ffffff" stroke="#333333" stroke-width="1.5" class="nf-metro-station" data-station-id="sqlite" data-station-lines="main" data-station-label="SQLite results" data-section-id="__implicit__" data-section-name="" />
+</g>
+<g class="nf-metro-station-group" data-node-id="reports" data-node-cx="749.6" data-node-cy="168.0" data-node-r="5.0" data-node-groups="reports" data-node-w="10.0" data-node-h="10.0" data-node-rx="5.0">
+<rect x="744.6" y="163.0" width="10.0" height="10.0" rx="5.0" ry="5.0" fill="#ffffff" stroke="#333333" stroke-width="1.5" class="nf-metro-station" data-station-id="reports" data-station-lines="reports" data-station-label="VCF / TSV / Excel / SigProfiler reports" data-section-id="__implicit__" data-section-name="" />
+</g>
+<g class="nf-metro-station-group" data-node-id="vcfanno" data-node-cx="423.3" data-node-cy="164.0" data-node-r="5.0" data-node-groups="vcfanno" data-node-w="10.0" data-node-h="10.0" data-node-rx="5.0">
+<rect x="418.3" y="159.0" width="10.0" height="10.0" rx="5.0" ry="5.0" fill="#ffffff" stroke="#333333" stroke-width="1.5" class="nf-metro-station" data-station-id="vcfanno" data-station-lines="vcfanno" data-station-label="OPENCRAVAT_VCFANNO" data-section-id="__implicit__" data-section-name="" />
+</g>
+<g class="nf-metro-station-group" data-node-id="vcf" data-node-cx="548.8" data-node-cy="164.0" data-node-r="5.0" data-node-groups="vcfanno" data-node-w="10.0" data-node-h="10.0" data-node-rx="5.0">
+<rect x="543.8" y="159.0" width="10.0" height="10.0" rx="5.0" ry="5.0" fill="#ffffff" stroke="#333333" stroke-width="1.5" class="nf-metro-station" data-station-id="vcf" data-station-lines="vcfanno" data-station-label="Annotated VCF" data-section-id="__implicit__" data-section-name="" />
+</g>
+<text x="97.0" y="135.0" font-size="13.0" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="3.0" stroke-linejoin="round" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" aria-hidden="true" class="nf-metro-label-halo" text-anchor="middle" dominant-baseline="hanging">Input variants</text>
+<text x="97.0" y="135.0" font-size="13.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="hanging" data-station-id="input" class="nf-metro-station-label">Input variants</text>
+<text x="222.5" y="106.0" font-size="13.0" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="3.0" stroke-linejoin="round" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" aria-hidden="true" class="nf-metro-label-halo" text-anchor="middle" dominant-baseline="auto">OPENCRAVAT_SETUP</text>
+<text x="222.5" y="106.0" font-size="13.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="auto" data-station-id="modules" class="nf-metro-station-label">OPENCRAVAT_SETUP</text>
+<text x="423.3" y="131.0" font-size="13.0" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="3.0" stroke-linejoin="round" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" aria-hidden="true" class="nf-metro-label-halo" text-anchor="middle" dominant-baseline="hanging">OC_BATCH</text>
+<text x="423.3" y="131.0" font-size="13.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="hanging" data-station-id="run" class="nf-metro-station-label">OC_BATCH</text>
+<text x="423.3" y="175.0" font-size="13.0" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="3.0" stroke-linejoin="round" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" aria-hidden="true" class="nf-metro-label-halo" text-anchor="middle" dominant-baseline="hanging">OPENCRAVAT_VCFANNO</text>
+<text x="423.3" y="175.0" font-size="13.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="hanging" data-station-id="vcfanno" class="nf-metro-station-label">OPENCRAVAT_VCFANNO</text>
+<text x="548.8" y="106.0" font-size="13.0" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="3.0" stroke-linejoin="round" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" aria-hidden="true" class="nf-metro-label-halo" text-anchor="middle" dominant-baseline="auto">OPENCRAVAT_MERGEREPORT</text>
+<text x="548.8" y="106.0" font-size="13.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="auto" data-station-id="merge" class="nf-metro-station-label">OPENCRAVAT_MERGEREPORT</text>
+<text x="548.8" y="150.6" font-size="13.0" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="3.0" stroke-linejoin="round" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" aria-hidden="true" class="nf-metro-label-halo" text-anchor="middle" dominant-baseline="auto">Annotated VCF</text>
+<text x="548.8" y="150.6" font-size="13.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="auto" data-station-id="vcf" class="nf-metro-station-label">Annotated VCF</text>
+<text x="749.6" y="131.0" font-size="13.0" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="3.0" stroke-linejoin="round" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" aria-hidden="true" class="nf-metro-label-halo" text-anchor="middle" dominant-baseline="hanging">SQLite results</text>
+<text x="749.6" y="131.0" font-size="13.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="hanging" data-station-id="sqlite" class="nf-metro-station-label">SQLite results</text>
+<text x="749.6" y="179.0" font-size="13.0" fill="#2b2b2b" stroke="#2b2b2b" stroke-width="3.0" stroke-linejoin="round" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" aria-hidden="true" class="nf-metro-label-halo" text-anchor="middle" dominant-baseline="hanging">VCF / TSV / Excel / SigProfiler reports</text>
+<text x="749.6" y="179.0" font-size="13.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="bold" text-anchor="middle" dominant-baseline="hanging" data-station-id="reports" class="nf-metro-station-label">VCF / TSV / Excel / SigProfiler reports</text>
+<rect x="30.0" y="240.0" width="252.50000000000003" height="96.0" rx="6" ry="6" fill="rgba(0, 0, 0, 0.3)" class="nf-metro-legend-bg" />
+<path d="M42.0,264.0 L66.0,264.0" stroke="#4CAF50" stroke-width="3.0" stroke-linecap="round" />
+<text x="78.0" y="264.0" font-size="14.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" dy="0.3em" class="nf-metro-legend-text">Annotation</text>
+<path d="M42.0,288.0 L66.0,288.0" stroke="#2196F3" stroke-width="3.0" stroke-linecap="round" />
+<text x="78.0" y="288.0" font-size="14.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" dy="0.3em" class="nf-metro-legend-text">Fast VCF mode (--vcfanno)</text>
+<path d="M42.0,312.0 L66.0,312.0" stroke="#F5A623" stroke-width="3.0" stroke-linecap="round" stroke-dasharray="8,4" />
+<text x="78.0" y="312.0" font-size="14.0" fill="#e0e0e0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" dy="0.3em" class="nf-metro-legend-text">Reports</text>
+<text x="959.0" y="352.0" font-size="8" fill="rgba(150, 150, 150, 0.6)" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="end">created with nf-metro v3.0.0</text>
+</svg>

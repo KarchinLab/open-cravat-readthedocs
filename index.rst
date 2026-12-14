@@ -30,6 +30,7 @@ OpenCRAVAT
   :hidden:
   :caption: Additional Tools
 
+  opencravat-nf.rst
   OpenCRAVAT-Variant-Report.rst
   VCFAnno.rst
 
